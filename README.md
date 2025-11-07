@@ -1,8 +1,4 @@
 # Game Development Projects with Unreal Engine
-[![GitHub issues](https://img.shields.io/github/issues/PacktPublishing/Game-Development-Projects-with-Unreal-Engine.svg)](https://github.com/PacktPublishing/Game-Development-Projects-with-Unreal-Engine/issues)
-[![GitHub forks](https://img.shields.io/github/forks/PacktPublishing/Game-Development-Projects-with-Unreal-Engine.svg)](https://github.com/PacktPublishing/Game-Development-Projects-with-Unreal-Engine/network)
-[![GitHub stars](https://img.shields.io/github/stars/PacktPublishing/Game-Development-Projects-with-Unreal-Engine.svg)](https://github.com/PacktPublishing/Game-Development-Projects-with-Unreal-Engine/stargazers)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/PacktPublishing/Game-Development-Projects-with-Unreal-Engine/pulls)
 
 This is the repository for [Game Development Projects with Unreal Engine](https://www.amazon.com/Game-Development-Projects-Unreal-Engine/dp/1800209223/ref=sr_1_1?dchild=1&keywords=Game%20Development%20Projects%20with%20Unreal%20Engine&qid=1611055595&sr=8-1&utm_source=GitHub&utm_medium=Repository&utm_campaign=9781800209220&utm_term=Unreal%20Engine&utm_content=Game%20Development%20Projects%20with%20Unreal%20Engine), published by [Packt](https://www.packtpub.com/?utm_source=github). It contains all the supporting project files necessary to work through the course from start to finish.
 
